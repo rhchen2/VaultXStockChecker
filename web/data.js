@@ -38,7 +38,7 @@ const STOCK = {
       "msrp": 31.99,
       "b2b_min1": 31.99,
       "breaks": [],
-      "status": "Sold Out"
+      "status": "In Stock"
     },
     {
       "size": "9-Pocket Exo-Tec® Zip Binder",
